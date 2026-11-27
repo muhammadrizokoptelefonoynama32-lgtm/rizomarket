@@ -1,0 +1,16 @@
+/* === Rizo Market: Sahifalar, Savatcha, Buyurtma va Filtrlar === */
+.bx { background: var(--s1); border: 1px solid var(--ln); border-radius: 24px; padding: 28px; margin-bottom: 24px; position: relative; overflow: hidden; }
+.b1 { background: linear-gradient(135deg, color-mix(in srgb,var(--hl) 12%,var(--s1)), var(--s1)); border-color: color-mix(in srgb,var(--hl) 30%,var(--ln)); }
+.b1 h1 { font-size: 38px; line-height: 1.1; margin-bottom: 12px; }
+.b1 h1 em { font-style: normal; color: var(--hl); }
+.fbar { background: var(--s1); border: 1px solid var(--ln); border-radius: 20px; padding: 14px 18px; margin-bottom: 20px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+.fbar label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 700; color: var(--mu); }
+select, .f { background: var(--s2); border: 1px solid var(--ln); border-radius: 12px; padding: 9px 12px; color: var(--ink); outline: none; }
+.dt { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 36px; background: var(--s1); border: 1px solid var(--ln); border-radius: 28px; padding: 28px; margin-bottom: 28px; }
+.dt .pt { aspect-ratio: 1/1; border-radius: 20px; overflow: hidden; background: var(--s2); display: grid; place-items: center; }
+.dt .pt img { width: 100%; height: 100%; object-fit: cover; }
+.two { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
+.t { width: 100%; border-collapse: collapse; margin-top: 14px; }
+.t th, .t td { padding: 14px; border-bottom: 1px solid var(--ln); text-align: left; }
+.empty { text-align: center; padding: 60px 20px; color: var(--mu); background: var(--s1); border: 2px dashed var(--ln); border-radius: 24px; }
+.ord { background: var(--s1); border: 1px solid var(--ln); border-radius: 20px; padding: 20px; margin-bottom: 16px; }

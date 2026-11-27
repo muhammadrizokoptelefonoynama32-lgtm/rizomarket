@@ -1,0 +1,36 @@
+/* === Rizo Market: Ranglar va Mavzu O'zgaruvchilari === */
+:root {
+  --bg: #07070c;
+  --s1: #11111a;
+  --s2: #1a1a26;
+  --ink: #f4f4f8;
+  --mu: #9d9db2;
+  --ln: rgba(255,255,255,.09);
+  --bt: #c8f23d;
+  --bi: #0b0b10;
+  --hl: #c8f23d;
+  --hi: #0b0b10;
+  --hlt: #c8f23d;
+  --a2: #22d3ee;
+  --rd: #ff4d6d;
+  --gr: #34d399;
+  --sh: 0 28px 60px -22px rgba(0,0,0,.75);
+  --glass: rgba(17,17,26,.72);
+}
+:root[data-theme="light"] {
+  --bg: #f5f3ee;
+  --s1: #fff;
+  --s2: #efece5;
+  --ink: #15151c;
+  --mu: #6a6a78;
+  --ln: rgba(20,20,30,.1);
+  --hlt: color-mix(in srgb,var(--hl) 55%,#000);
+  --rd: #e11d48;
+  --gr: #059669;
+  --sh: 0 26px 50px -26px rgba(30,30,60,.4);
+  --glass: rgba(255,255,255,.78);
+}
+:root[data-accent=blue] { --bt: #4da3ff; --hl: #4da3ff; --bi: #06121f; --hi: #06121f; --hlt: #4da3ff; --a2: #a78bfa; }
+:root[data-accent=violet] { --bt: #9b7bff; --hl: #9b7bff; --bi: #0e0720; --hi: #0e0720; --hlt: #b9a3ff; --a2: #f472b6; }
+:root[data-accent=rose] { --bt: #ff6fa5; --hl: #ff6fa5; --bi: #200612; --hi: #200612; --hlt: #ff6fa5; --a2: #fb923c; }
+:root[data-accent=orange] { --bt: #ff9d3d; --hl: #ff9d3d; --bi: #200d05; --hi: #200d05; --hlt: #ff9d3d; --a2: #facc15; }

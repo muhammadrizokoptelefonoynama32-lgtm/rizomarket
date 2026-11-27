@@ -1,0 +1,17 @@
+/* === Rizo Market: Mobil va Planshet Moslashuvchanligi === */
+.tabs { display: none; position: fixed; left: 10px; right: 10px; bottom: calc(10px + env(safe-area-inset-bottom,0px)); z-index: 25; background: var(--glass); backdrop-filter: blur(20px) saturate(1.6); border: 1px solid var(--ln); border-radius: 24px; padding: 6px; justify-content: space-around; box-shadow: var(--sh); }
+.tb2 { display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10px; font-weight: 700; color: var(--mu); padding: 8px 12px; border-radius: 16px; border: none; background: none; cursor: pointer; }
+.tb2.on { color: var(--hl); background: var(--s2); }
+
+@media(max-width: 900px) {
+  .app { grid-template-columns: 1fr; }
+  .sb { display: none; }
+  .tabs { display: flex; }
+  .tb .lg { display: flex; font-size: 20px; }
+  .ftg { grid-template-columns: 1fr 1fr; }
+  .two, .dt { grid-template-columns: 1fr; }
+  #view { padding: 16px 14px 120px; }
+  .ftr { padding: 32px 16px 120px; }
+  .chat { bottom: calc(90px + env(safe-area-inset-bottom,0px)); right: 14px; left: 14px; width: auto; }
+  .fab { bottom: calc(84px + env(safe-area-inset-bottom,0px)); right: 16px; padding: 10px 16px; }
+}

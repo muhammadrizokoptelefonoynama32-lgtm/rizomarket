@@ -1,0 +1,23 @@
+/* === Rizo Market: Asosiy Maket va Navigatsiya === */
+.app { display: grid; grid-template-columns: 264px minmax(0,1fr); min-height: 100vh; }
+.sb { position: sticky; top: 0; height: 100vh; padding: 24px 16px; border-right: 1px solid var(--ln); display: flex; flex-direction: column; gap: 4px; background: color-mix(in srgb,var(--bg) 70%,transparent); backdrop-filter: blur(18px); }
+.main { display: flex; flex-direction: column; min-width: 0; }
+.tb { position: sticky; top: 0; z-index: 20; height: 68px; padding: 0 24px; display: flex; align-items: center; gap: 16px; background: var(--glass); backdrop-filter: blur(18px) saturate(1.5); border-bottom: 1px solid var(--ln); }
+.lg { font-size: 24px; font-weight: 800; color: var(--ink); display: flex; align-items: baseline; gap: 2px; }
+.lg i { font-style: normal; color: var(--hl); }
+.sr { flex: 1; min-width: 0; position: relative; display: flex; align-items: center; }
+.sr input { width: 100%; background: var(--s2); border: 1px solid var(--ln); border-radius: 14px; padding: 10px 14px 10px 40px; color: var(--ink); font-size: 14px; outline: none; }
+.sr input:focus { border-color: var(--hl); }
+.sr svg { position: absolute; left: 14px; width: 18px; height: 18px; color: var(--mu); }
+.ib { width: 42px; height: 42px; border-radius: 12px; background: var(--s2); border: 1px solid var(--ln); color: var(--ink); display: grid; place-items: center; cursor: pointer; position: relative; }
+.ib:hover { border-color: var(--hl); color: var(--hl); }
+.badge { position: absolute; top: -4px; right: -4px; background: var(--hl); color: var(--hi); font-size: 11px; font-weight: 800; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; }
+.nv { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; color: var(--mu); font-weight: 600; font-size: 14px; transition: background .15s, color .15s; }
+.nv:hover { background: var(--s2); color: var(--ink); }
+.nv.on { background: var(--s2); color: var(--ink); font-weight: 700; position: relative; }
+.nv.on::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 4px; border-radius: 0 4px 4px 0; background: var(--hl); }
+.nv svg { width: 20px; height: 20px; }
+.ftr { margin-top: auto; padding: 48px 24px 32px; border-top: 1px solid var(--ln); background: var(--s1); font-size: 14px; }
+.ftg { display: grid; grid-template-columns: 2fr 1fr 1.5fr 1fr; gap: 32px; margin-bottom: 32px; }
+.ftb { padding-top: 20px; border-top: 1px solid var(--ln); display: flex; justify-content: space-between; color: var(--mu); font-size: 13px; }
+#view { padding: 24px; flex: 1; }
